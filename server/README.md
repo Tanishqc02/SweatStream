@@ -1,0 +1,1 @@
+Server README: run `npm install` then `npm start`. Ensure optional `MONGODB_URI` and `JWT_SECRET` are set in environment or `.env`.

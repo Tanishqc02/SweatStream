@@ -1,0 +1,11 @@
+{
+  "name": "sweatstream",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "install-all": "(cd server && npm install) && (cd client && npm install)",
+    "build": "(cd client && npm run build)",
+    "start": "node server/index.js",
+    "build-and-start": "npm run build && npm run start"
+  }
+}
